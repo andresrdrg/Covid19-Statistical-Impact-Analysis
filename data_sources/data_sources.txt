@@ -1,0 +1,4 @@
+https://covidtracking.com/data/download/all-states-history.csv
+https://github.com/nychealth/coronavirus-data/blob/master/latest/now-weekly-case-rate-age.csv
+https://statepolicies.com/data/library/
+https://figshare.com/articles/dataset/Income_disparities_in_COVID-19_vaccine_and_booster_uptake_in_the_United_States_An_analysis_of_cross-sectional_data_from_the_Medical_Expenditure_Panel_Survey/25043915
